@@ -14,7 +14,7 @@ import {
   Signer,
   TransactionBuilder,
   transactionBuilder,
-} from '@metaplex-foundation/umi';
+} from '@trezoaplex-foundation/umi';
 import {
   Serializer,
   mapSerializer,
@@ -22,7 +22,7 @@ import {
   u16,
   u32,
   u8,
-} from '@metaplex-foundation/umi/serializers';
+} from '@trezoaplex-foundation/umi/serializers';
 import { getMyAccountSize } from '../accounts';
 import {
   ResolvedAccount,
@@ -78,7 +78,7 @@ export function create(
 ): TransactionBuilder {
   // Program ID.
   const programId = context.programs.getPublicKey(
-    'mplProjectName',
+    'tplProjectName',
     'MyProgram1111111111111111111111111111111111'
   );
 

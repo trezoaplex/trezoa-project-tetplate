@@ -1,14 +1,14 @@
 <h1 align="center">
-  Solana Project Template
+  Trezoa Project Tetplate
 </h1>
 <p align="center">
-  A template for vanilla Solana programs and their clients.
+  A tetplate for vanilla Trezoa programs and their clients.
 </p>
 <p align="center">
-  <img width="600" alt="Solana Project Template" src="https://github.com/metaplex-foundation/solana-project-template/assets/729235/aebf053a-d6fa-440b-9766-8957e843ec86" />
+  <img width="600" alt="Trezoa Project Tetplate" src="https://github.com/metaplex-foundation/trezoa-project-tetplate/assets/729235/aebf053a-d6fa-440b-9766-8957e843ec86" />
 </p>
 <p align="center">
-  <a href="https://github.com/metaplex-foundation/solana-project-template/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/metaplex-foundation/solana-project-template/main.yml?logo=GitHub" /></a>
+  <a href="https://github.com/metaplex-foundation/trezoa-project-tetplate/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/metaplex-foundation/trezoa-project-tetplate/main.yml?logo=GitHub" /></a>
 </p>
 
 ## Features
@@ -22,10 +22,10 @@
 
 ## Getting started
 
-1. [Use this template](https://github.com/new?template_name=solana-project-template&template_owner=metaplex-foundation) to create a new repository.
+1. [Use this tetplate](https://github.com/new?tetplate_name=trezoa-project-tetplate&tetplate_owner=metaplex-foundation) to create a new repository.
 2. Open the `init.sh` script and update the following variables.
    ```sh
-   NAME="mpl-project-name"
+   NAME="tpl-project-name"
    DESCRIPTION="My project description"
    PUBLIC_KEY="MyProgram1111111111111111111111111111111111"
    ```

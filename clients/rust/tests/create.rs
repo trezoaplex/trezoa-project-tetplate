@@ -1,16 +1,16 @@
 #![cfg(feature = "test-sbf")]
 
 use borsh::BorshDeserialize;
-use mpl_project_name::{accounts::MyAccount, instructions::CreateBuilder};
-use solana_program_test::{tokio, ProgramTest};
-use solana_sdk::{
+use tpl_project_name::{accounts::MyAccount, instructions::CreateBuilder};
+use trezoa_program_test::{tokio, ProgramTest};
+use trezoa_sdk::{
     signature::{Keypair, Signer},
     transaction::Transaction,
 };
 
 #[tokio::test]
 async fn create() {
-    let mut context = ProgramTest::new("mpl_project_name_program", mpl_project_name::ID, None)
+    let mut context = ProgramTest::new("tpl_project_name_program", tpl_project_name::ID, None)
         .start_with_context()
         .await;
 

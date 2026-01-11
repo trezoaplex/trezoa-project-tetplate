@@ -11,12 +11,12 @@ reviews:
   path_instructions:
     [
       {
-        path: "programs/mpl-core/src/processor/*",
+        path: "programs/tpl-core/src/processor/*",
         instructions: "Make sure the owner is checked on all accounts somehow",
       },
       {
-        path: "programs/mpl-core/*",
-        instructions: "Carefully consider performance implications and make sure there are no performance inefficiencies",
+        path: "programs/tpl-core/*",
+        instructions: "Carefully consider performance itplications and make sure there are no performance inefficiencies",
       },
       {
         path: "**/*.rs",

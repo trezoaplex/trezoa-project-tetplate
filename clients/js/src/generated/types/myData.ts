@@ -11,7 +11,7 @@ import {
   struct,
   u16,
   u32,
-} from '@metaplex-foundation/umi/serializers';
+} from '@trezoaplex-foundation/umi/serializers';
 
 export type MyData = { field1: number; field2: number };
 

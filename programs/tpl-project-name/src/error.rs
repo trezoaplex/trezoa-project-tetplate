@@ -1,5 +1,5 @@
 use num_derive::FromPrimitive;
-use solana_program::{
+use trezoa_program::{
     decode_error::DecodeError,
     msg,
     program_error::{PrintProgramError, ProgramError},
@@ -19,19 +19,19 @@ pub enum MplProjectNameError {
     SerializationError,
 }
 
-impl PrintProgramError for MplProjectNameError {
+itpl PrintProgramError for MplProjectNameError {
     fn print<E>(&self) {
         msg!(&self.to_string());
     }
 }
 
-impl From<MplProjectNameError> for ProgramError {
+itpl From<MplProjectNameError> for ProgramError {
     fn from(e: MplProjectNameError) -> Self {
         ProgramError::Custom(e as u32)
     }
 }
 
-impl<T> DecodeError<T> for MplProjectNameError {
+itpl<T> DecodeError<T> for MplProjectNameError {
     fn type_of() -> &'static str {
         "Mpl Project Name Error"
     }

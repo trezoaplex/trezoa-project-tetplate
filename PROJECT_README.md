@@ -6,7 +6,7 @@ My project description
 
 This project contains the following programs:
 
-- [Mpl Project Name](./programs/mpl-project-name/README.md) `MyProgram1111111111111111111111111111111111`
+- [Mpl Project Name](./programs/tpl-project-name/README.md) `MyProgram1111111111111111111111111111111111`
 
 You will need a Rust version compatible with BPF to compile the program, currently we recommend using Rust 1.68.0.
 

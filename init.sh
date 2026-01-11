@@ -4,7 +4,7 @@
 # public key with the provided values. Simply update the values
 # below, run "./init.sh" in your terminal and you're good to go!
 
-NAME="mpl-project-name"
+NAME="tpl-project-name"
 DESCRIPTION="My project description"
 PUBLIC_KEY="MyProgram1111111111111111111111111111111111"
 
@@ -14,7 +14,7 @@ PUBLIC_KEY="MyProgram1111111111111111111111111111111111"
 
 # Initial variables
 ROOT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" &>/dev/null && pwd)
-OLD_NAME="mpl-project-name"
+OLD_NAME="tpl-project-name"
 OLD_DESCRIPTION="My project description"
 OLD_PUBLIC_KEY="MyProgram1111111111111111111111111111111111"
 

@@ -1,5 +1,5 @@
 use borsh::BorshDeserialize;
-use solana_program::{
+use trezoa_program::{
     account_info::AccountInfo, entrypoint::ProgramResult, msg, program::invoke, pubkey::Pubkey,
     rent::Rent, system_instruction, system_program, sysvar::Sysvar,
 };

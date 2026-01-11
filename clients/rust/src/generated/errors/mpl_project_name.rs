@@ -21,8 +21,8 @@ pub enum MplProjectNameError {
     SerializationError,
 }
 
-impl solana_program::program_error::PrintProgramError for MplProjectNameError {
+itpl trezoa_program::program_error::PrintProgramError for MplProjectNameError {
     fn print<E>(&self) {
-        solana_program::msg!(&self.to_string());
+        trezoa_program::msg!(&self.to_string());
     }
 }

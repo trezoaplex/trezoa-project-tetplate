@@ -18,7 +18,7 @@ import {
   deserializeAccount,
   gpaBuilder,
   publicKey as toPublicKey,
-} from '@metaplex-foundation/umi';
+} from '@trezoaplex-foundation/umi';
 import {
   Serializer,
   mapSerializer,
@@ -26,7 +26,7 @@ import {
   string,
   struct,
   u8,
-} from '@metaplex-foundation/umi/serializers';
+} from '@trezoaplex-foundation/umi/serializers';
 import { Key, KeyArgs, getKeySerializer } from '../types';
 
 export type MyPdaAccount = Account<MyPdaAccountAccountData>;
@@ -117,7 +117,7 @@ export function getMyPdaAccountGpaBuilder(
   context: Pick<Context, 'rpc' | 'programs'>
 ) {
   const programId = context.programs.getPublicKey(
-    'mplProjectName',
+    'tplProjectName',
     'MyProgram1111111111111111111111111111111111'
   );
   return gpaBuilder(context, programId)
@@ -145,7 +145,7 @@ export function findMyPdaAccountPda(
   }
 ): Pda {
   const programId = context.programs.getPublicKey(
-    'mplProjectName',
+    'tplProjectName',
     'MyProgram1111111111111111111111111111111111'
   );
   return context.eddsa.findPda(programId, [

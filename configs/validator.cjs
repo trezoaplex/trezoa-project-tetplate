@@ -11,7 +11,7 @@ module.exports = {
     commitment: "processed",
     programs: [
       {
-        label: "Mpl Project Name",
+        label: "Mpl Trezoa Name",
         programId: "MyProgram1111111111111111111111111111111111",
         deployPath: getProgram("mpl_project_name_program.so"),
       },
@@ -24,7 +24,7 @@ module.exports = {
         deployPath: getProgram("mpl_token_metadata.so"),
       },
       {
-        label: "SPL Noop",
+        label: "TPL Noop",
         programId: "noopb9bkMVfRPU8AsbpTUg8AQkHtKwMYZiFUjNRtMmV",
         deployPath: getProgram("spl_noop.so"),
       },
