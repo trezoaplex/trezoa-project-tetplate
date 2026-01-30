@@ -1,5 +1,5 @@
 [package]
-name = "tpl-project-name-program"
+name = "tpl-trezoa-name-program"
 version = "0.1.0"
 edition = "2021"
 readme = "./README.md"

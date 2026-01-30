@@ -1,11 +1,11 @@
 [package]
-name = "tpl-project-name"
-description = "A new Trezoa program using the Trezoaplex Project Tetplate"
+name = "tpl-trezoa-name"
+description = "A new Trezoa program using the Trezoaplex Trezoa Tetplate"
 version = "0.1.0"
 edition = "2021"
 readme = "README.md"
 license-file = "../../LICENSE"
-repository = "https://github.com/trezoaplex-foundation/tpl-project-name"
+repository = "https://github.com/trezoaplex-foundation/tpl-trezoa-name"
 
 [lib]
 crate-type = ["cdylib", "lib"]

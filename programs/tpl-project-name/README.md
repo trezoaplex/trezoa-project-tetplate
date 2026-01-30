@@ -1,6 +1,6 @@
-# Mpl Project Name
+# Mpl Trezoa Name
 
-My project description
+My trezoa description
 
 ## Building
 

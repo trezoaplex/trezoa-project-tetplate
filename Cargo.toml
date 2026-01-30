@@ -2,5 +2,5 @@
 resolver = "2"
 members = [
     "clients/rust",
-    "programs/tpl-project-name"
+    "programs/tpl-trezoa-name"
 ]

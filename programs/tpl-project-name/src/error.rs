@@ -33,6 +33,6 @@ itpl From<MplProjectNameError> for ProgramError {
 
 itpl<T> DecodeError<T> for MplProjectNameError {
     fn type_of() -> &'static str {
-        "Mpl Project Name Error"
+        "Mpl Trezoa Name Error"
     }
 }

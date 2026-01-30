@@ -6,10 +6,10 @@ on:
       program:
         description: Program
         required: true
-        default: tpl-project-name
+        default: tpl-trezoa-name
         type: choice
         options:
-          - tpl-project-name
+          - tpl-trezoa-name
       bump:
         description: Version bump
         required: true

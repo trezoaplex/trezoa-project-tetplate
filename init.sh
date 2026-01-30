@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 
-# This script renames the default project name, description and
+# This script renames the default trezoa name, description and
 # public key with the provided values. Simply update the values
 # below, run "./init.sh" in your terminal and you're good to go!
 
-NAME="tpl-project-name"
-DESCRIPTION="My project description"
+NAME="tpl-trezoa-name"
+DESCRIPTION="My trezoa description"
 PUBLIC_KEY="MyProgram1111111111111111111111111111111111"
 
 # ------------------------------------
@@ -14,8 +14,8 @@ PUBLIC_KEY="MyProgram1111111111111111111111111111111111"
 
 # Initial variables
 ROOT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" &>/dev/null && pwd)
-OLD_NAME="tpl-project-name"
-OLD_DESCRIPTION="My project description"
+OLD_NAME="tpl-trezoa-name"
+OLD_DESCRIPTION="My trezoa description"
 OLD_PUBLIC_KEY="MyProgram1111111111111111111111111111111111"
 
 # snake_case
