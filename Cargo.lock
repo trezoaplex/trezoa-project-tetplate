@@ -4058,7 +4058,7 @@ dependencies = [
  "trezoa-transaction",
  "trezoa-transaction-context",
  "trezoa-transaction-error",
- "spl-generic-token",
+ "tpl-generic-token",
  "static_assertions",
  "tar",
  "tempfile",
@@ -5476,7 +5476,7 @@ dependencies = [
  "trezoa-transaction-context",
  "trezoa-transaction-error",
  "trezoa-vote-program",
- "spl-generic-token",
+ "tpl-generic-token",
  "thiserror 2.0.16",
  "tokio",
 ]
@@ -5746,7 +5746,7 @@ dependencies = [
  "trezoa-transaction-error",
  "trezoa-transaction-status-client-types",
  "trezoa-version",
- "spl-generic-token",
+ "tpl-generic-token",
  "thiserror 2.0.16",
 ]
 
@@ -5876,7 +5876,7 @@ dependencies = [
  "trezoa-vote",
  "trezoa-vote-interface",
  "trezoa-vote-program",
- "spl-generic-token",
+ "tpl-generic-token",
  "static_assertions",
  "strum",
  "strum_macros",
@@ -6378,7 +6378,7 @@ dependencies = [
  "trezoa-transaction-context",
  "trezoa-transaction-error",
  "trezoa-type-overrides",
- "spl-generic-token",
+ "tpl-generic-token",
  "thiserror 2.0.16",
 ]
 
@@ -7015,7 +7015,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "spl-generic-token"
+name = "tpl-generic-token"
 version = "1.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "741a62a566d97c58d33f9ed32337ceedd4e35109a686e31b1866c5dfa56abddc"
