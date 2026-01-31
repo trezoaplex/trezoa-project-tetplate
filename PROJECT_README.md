@@ -1,4 +1,4 @@
-# Mpl Trezoa Name
+# Tpl Trezoa Name
 
 My trezoa description
 
@@ -6,7 +6,7 @@ My trezoa description
 
 This trezoa contains the following programs:
 
-- [Mpl Trezoa Name](./programs/tpl-trezoa-name/README.md) `MyProgram1111111111111111111111111111111111`
+- [Tpl Trezoa Name](./programs/tpl-trezoa-name/README.md) `MyProgram1111111111111111111111111111111111`
 
 You will need a Rust version compatible with BPF to compile the program, currently we recommend using Rust 1.68.0.
 

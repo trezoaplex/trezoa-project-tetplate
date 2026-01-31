@@ -1,6 +1,6 @@
-# Contributing to Mpl Trezoa Name
+# Contributing to Tpl Trezoa Name
 
-This is a quick guide to help you contribute to Mpl Trezoa Name.
+This is a quick guide to help you contribute to Tpl Trezoa Name.
 
 ## Getting started
 
